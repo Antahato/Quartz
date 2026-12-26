@@ -1,0 +1,25 @@
+# Secrets & local Android signing keystore (NEVER commit)
+android/keystore/
+android/local.properties
+
+# Android / Gradle build outputs
+android/.gradle/
+android/build/
+android/app/build/
+
+# Windows / .NET build outputs
+windows/bin/
+windows/obj/
+windows-tests/bin/
+windows-tests/obj/
+
+# Packaged release artifacts (published via GitHub Releases)
+dist/
+
+# IDE & OS files
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
